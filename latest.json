@@ -1,12 +1,12 @@
-{
-  "schemaVersion": 1,
-  "packageName": "power-smart-task",
-  "channel": "stable",
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "downloadUrl": "https://rao-noman-dev.github.io/release-power-smart-task/releases/1.0.0/Power-Smart-Task-1.0.0-windows.zip",
-  "sha256": "515d64f1febce5206154d869d7c1c5938220ce14938db58fe1969302755464ec",
-  "fileSizeBytes": 538645,
-  "publishedAt": "2026-11-08T03:10:33.995Z",
-  "releaseNotes": "First Windows download of the local Power Smart Task app. JazzCash payment collection stays closed. Complimentary Pro remains an administrator grant."
+﻿{
+    "schemaVersion":  1,
+    "packageName":  "power-smart-task",
+    "channel":  "stable",
+    "versionCode":  2,
+    "versionName":  "1.1.0-free-all",
+    "downloadUrl":  "https://rao-noman-dev.github.io/release-power-smart-task/releases/1.1.0/Power-Smart-Task-1.1.0-free-all-windows.zip",
+    "sha256":  "980b5b20721e1508ca9ff076785837eda82122cf52fa0d050e8e2070f097d1e8",
+    "fileSizeBytes":  773532,
+    "publishedAt":  "2026-12-08T17:16:14.821Z",
+    "releaseNotes":  "Power Smart Task 1.1.0 Free All Windows release. JazzCash payment collection remains closed."
 }
