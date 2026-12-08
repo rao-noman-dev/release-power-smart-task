@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0-free-all",
+  "versionCode": 2,
+  "accessModel": "free_all",
+  "status": "candidate_not_published",
+  "file": "Power-Smart-Task-1.1.0-free-all-windows.zip",
+  "fileSizeBytes": 773532,
+  "sha256": "980b5b20721e1508ca9ff076785837eda82122cf52fa0d050e8e2070f097d1e8",
+  "createdAt": "2026-12-08T17:05:33.842Z",
+  "acceptance": "Real DB/browser/provider/restore testing and public distribution approval required."
+}
